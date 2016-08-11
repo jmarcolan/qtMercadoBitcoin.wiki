@@ -1,0 +1,1 @@
+Esse modulo é de leitura de graficos
